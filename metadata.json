@@ -1,0 +1,6 @@
+{
+  "name": "Curtain Studio",
+  "description": "AI Curtain Visualisation & Business Management studio for interior measurements, fabric previews, and room visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Curtain Studio</string>
+    <string name="studio_subtitle">AI Curtain Visualiser</string>
+    <string name="step_photo">Photo</string>
+    <string name="step_mark">Mark Area</string>
+    <string name="step_style">Style</string>
+    <string name="step_fabric">Fabric</string>
+    <string name="step_preview">AI Preview</string>
+    <string name="action_open_camera">Open Camera</string>
+    <string name="action_upload_image">Upload Image</string>
+    <string name="action_replace_photo">Replace Photo</string>
+    <string name="action_generate_preview">Generate AI Preview</string>
+    <string name="action_regenerate">Regenerate</string>
+    <string name="action_save_image">Save Image</string>
+    <string name="action_share_image">Share</string>
+    <string name="camera_permission_rationale">Camera access is required to photograph the customer window directly. You can also upload an existing photo from your gallery.</string>
+</resources>
